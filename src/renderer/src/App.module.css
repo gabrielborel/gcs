@@ -1,0 +1,29 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  gap: 1px;
+  background: var(--bg-base);
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 280px 1fr 160px;
+  gap: 1px;
+  flex: 1;
+  min-height: 0;
+  background: var(--border);
+}
+
+.left, .center, .right {
+  background: var(--bg-panel);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.bottom {
+  height: 220px;
+  min-height: 0;
+  border-top: 1px solid var(--border);
+}

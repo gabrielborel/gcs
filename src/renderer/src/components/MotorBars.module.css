@@ -1,0 +1,98 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 8px;
+  gap: 12px;
+  height: 100%;
+}
+
+.title {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
+  align-self: flex-start;
+}
+
+.xDiagram {
+  display: grid;
+  grid-template-columns: 52px 24px 52px;
+  grid-template-rows: auto 24px auto;
+  gap: 4px;
+  align-items: end;
+  flex: 1;
+}
+
+.xSlot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.barContainer {
+  width: 28px;
+  height: 120px;
+  background: var(--bg-input);
+  border-radius: 3px 3px 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.barFill {
+  background: var(--teal);
+  width: 100%;
+  border-radius: 2px 2px 0 0;
+  transition: height 0.1s linear;
+  min-height: 0;
+}
+
+.motorLabel {
+  font-size: 11px;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.motorPos {
+  font-size: 9px;
+  color: var(--text-dim);
+}
+
+.motorPct {
+  font-size: 11px;
+  color: var(--teal);
+}
+
+.xCenter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.xSvg {
+  width: 40px;
+  height: 40px;
+}
+
+.avgRow {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  width: 100%;
+  justify-content: center;
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}
+
+.avgLabel {
+  font-size: 9px;
+  color: var(--text-dim);
+  letter-spacing: 0.08em;
+}
+
+.avgVal {
+  font-size: 18px;
+}

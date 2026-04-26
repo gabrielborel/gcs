@@ -1,0 +1,124 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  gap: 12px;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.title {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: border-color 0.3s;
+}
+
+.cardLabel {
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+}
+
+.cardBody {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.bigVal {
+  font-size: 22px;
+  color: var(--teal);
+  line-height: 1;
+}
+
+.unit {
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.sub {
+  width: 100%;
+  font-size: 10px;
+  color: var(--text-dim);
+  margin-top: 2px;
+}
+
+.rssiBar {
+  width: 100%;
+  height: 3px;
+  background: var(--bg-input);
+  border-radius: 2px;
+  margin-top: 4px;
+  overflow: hidden;
+}
+
+.rssiFill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.3s;
+}
+
+.gyroGrid {
+  display: grid;
+  grid-template-columns: 14px 1fr auto;
+  gap: 2px 6px;
+  align-items: baseline;
+  width: 100%;
+}
+
+.gyroLabel {
+  font-size: 10px;
+  color: var(--text-dim);
+}
+
+.gyroVal {
+  font-size: 13px;
+  color: var(--text);
+  text-align: right;
+}
+
+.modeVal {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.cmdRow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}
+
+.cmdBtn {
+  flex: 1;
+  padding: 6px;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+}
+
+.v2note {
+  font-size: 9px;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
