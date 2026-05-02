@@ -5,6 +5,7 @@ import ADI from './components/ADI'
 import TelemetryCards from './components/TelemetryCards'
 import MotorBars from './components/MotorBars'
 import LogPanel from './components/LogPanel'
+import Drone3D from './components/Drone3D'
 import styles from './App.module.css'
 
 const MAX_LOG = 1000
@@ -86,6 +87,7 @@ export default function App(): JSX.Element {
       <div className={styles.main}>
         <div className={styles.left}>
           <ADI imu={imu} />
+          <Drone3D imu={imu} />
         </div>
         <div className={styles.center}>
           <TelemetryCards imu={imu} status={status} />

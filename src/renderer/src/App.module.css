@@ -22,6 +22,10 @@
   flex-direction: column;
 }
 
+.left {
+  overflow-y: auto;
+}
+
 .bottom {
   height: 220px;
   min-height: 0;
